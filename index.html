@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hussein Korow Noor | ICT Officer and Data Analyst</title>
+<meta name="description" content="Portfolio of Hussein Korow Noor, a Computer Science graduate in Wajir, Kenya, with experience in ICT support, network maintenance and data analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!--
+  HOW TO EDIT
+  1. Open this file in VS Code and use the Live Server extension to preview it.
+  2. Search for "[" to find every placeholder (projects, certifications, LinkedIn, GitHub) and replace it.
+  3. "Download CV" links to Hussein_Korow_Noor_CV.pdf (and a Word link to the .docx). Keep both in the same folder as index.html. Add headshot.jpg there too.
+  4. Colours live in the :root block at the top of the style section.
+  5. The contact form opens the visitor's email app. It needs no server.
+-->
+<style>
+:root{
+  --navy:#3a2318; --teal:#b45309; --teal-soft:#f7e8d6;
+  --bg:#fffdfa; --surface:#f8f2ea; --line:#e6d9ca;
+  --text:#2a1c14; --muted:#6a5547; --accent:#b45309; --on-accent:#ffffff; --head:#3a2318;
+  --radius:14px;
+}
+:root[data-theme="dark"]{
+  --bg:#17110d; --surface:#221913; --line:#3b2e24;
+    --text:#f3ebe2; --muted:#c7b6a4; --accent:#f0a24a; --on-accent:#2a1500; --head:#fbf3ea; --teal-soft:#3a2a17;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#17110d; --surface:#221913; --line:#3b2e24;
+    --text:#f3ebe2; --muted:#c7b6a4; --accent:#f0a24a; --on-accent:#2a1500; --head:#fbf3ea; --teal-soft:#3a2a17;
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:1rem;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--on-accent);padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+section{padding:88px 0}
+h1,h2,h3{color:var(--head);line-height:1.15;letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.4vw,2.3rem);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:36px}
+
+/* nav */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;text-decoration:none;color:var(--head);letter-spacing:-.02em}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:26px;list-style:none;align-items:center}
+nav a{text-decoration:none;font-size:.93rem;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.tools{display:flex;gap:8px;align-items:center}
+.icon-btn{background:none;border:1px solid var(--line);color:var(--text);width:40px;height:40px;border-radius:10px;cursor:pointer;font-size:1.05rem;display:grid;place-items:center}
+.icon-btn:hover{border-color:var(--accent)}
+#menu{display:none}
+
+/* buttons */
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;font-size:.97rem;border:2px solid var(--accent);cursor:pointer;font-family:inherit;transition:transform .15s,background .15s}
+.btn.primary{background:var(--accent);color:var(--on-accent)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:hover{transform:translateY(-2px)}
+
+/* hero */
+.hero{padding:84px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.4rem);font-weight:800;margin-bottom:16px}
+.role{font-size:clamp(1.05rem,2vw,1.3rem);font-weight:600;color:var(--accent);margin-bottom:18px}
+.hero p.value{color:var(--muted);max-width:52ch;margin-bottom:30px;font-size:1.08rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.board{background:var(--navy);color:#f5ede4;border-radius:20px;padding:26px;box-shadow:0 24px 50px -28px rgba(58,35,24,.6)}
+:root[data-theme="dark"] .board{background:#2b1d14;border:1px solid var(--line)}
+.board h2{color:#fff;font-size:1rem;margin-bottom:16px;letter-spacing:0;font-weight:600}
+.board ul{list-style:none;display:grid;gap:14px}
+.board li{display:grid;grid-template-columns:12px 1fr;gap:12px;align-items:start;font-size:.95rem}
+.board li strong{display:block;color:#fff;font-weight:600}
+.board li small{color:#cdbba8;font-size:.85rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#f0a24a;margin-top:7px;box-shadow:0 0 0 0 rgba(240,162,74,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(240,162,74,0)}100%{box-shadow:0 0 0 0 rgba(240,162,74,0)}}
+
+.portrait{position:relative;margin:0;max-width:420px;justify-self:end;width:100%}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:22px;background:var(--teal-soft);box-shadow:0 24px 50px -28px rgba(58,35,24,.6)}
+.portrait .board{position:absolute;left:14px;right:14px;bottom:14px;padding:16px 18px;border-radius:14px;background:rgba(58,35,24,.9);backdrop-filter:blur(6px)}
+.portrait .board h2{margin-bottom:10px;font-size:.95rem}
+.portrait .board ul{gap:10px}
+.portrait .board small{display:none}
+.portrait.noimg .board{position:static}
+.portrait.noimg .board small{display:block}
+@media (max-width:900px){.portrait{justify-self:start}}
+
+/* about */
+.about{background:var(--surface)}
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px}
+.about p{margin-bottom:16px;color:var(--muted)}
+.facts{display:grid;gap:0;border-left:3px solid var(--accent);padding-left:22px;align-self:start}
+.facts div{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts dt{font-size:.85rem;color:var(--muted)}
+.facts dd{font-weight:600;color:var(--head)}
+
+.avatar{width:168px;height:168px;border-radius:50%;margin-bottom:22px;position:relative;overflow:hidden;display:grid;place-items:center;background:var(--teal-soft);color:var(--accent);font-weight:800;font-size:2.2rem;border:3px solid var(--accent)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.alt-cv{margin-top:14px;font-size:.9rem;color:var(--muted)}
+.alt-cv a{color:var(--accent);font-weight:600}
+
+/* skills */
+.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.group{border-top:3px solid var(--accent);background:var(--surface);padding:22px;border-radius:4px 4px 16px 16px}
+.group h3{font-size:1.05rem;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.chips li{background:var(--bg);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:.88rem}
+
+/* timeline */
+.timeline{position:relative;list-style:none;margin-left:8px;padding-left:30px;border-left:2px solid var(--line)}
+.timeline>li{position:relative;padding-bottom:40px}
+.timeline>li:last-child{padding-bottom:0}
+.timeline>li::before{content:"";position:absolute;left:-39px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.role-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;margin-bottom:8px}
+.role-head h3{font-size:1.15rem}
+.role-head .when{color:var(--muted);font-size:.92rem;font-weight:500}
+.org{color:var(--accent);font-weight:600;margin-bottom:8px}
+.timeline ul{padding-left:18px;color:var(--muted)}
+.timeline ul li{margin-bottom:6px}
+
+/* projects */
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.1rem}
+.card p{color:var(--muted);font-size:.93rem}
+.card b{color:var(--head);font-weight:600}
+.card a{margin-top:auto;color:var(--accent);font-weight:600;text-decoration:none}
+.card a:hover{text-decoration:underline}
+
+/* education */
+.edu-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.edu{background:var(--teal-soft);border-radius:var(--radius);padding:26px}
+.edu h3{margin-bottom:4px;font-size:1.15rem}
+.edu p{color:var(--muted)}
+.certs{border:2px dashed var(--line);border-radius:var(--radius);padding:26px}
+.certs h3{font-size:1.05rem;margin-bottom:10px}
+.certs ul{list-style:none;color:var(--muted);display:grid;gap:8px}
+
+/* contact */
+.contact{background:var(--navy);color:#f5ede4}
+:root[data-theme="dark"] .contact{background:#1d140e}
+.contact h2{color:#fff}
+.contact .lead{color:#d3c2b0}
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px}
+.links{list-style:none;display:grid;gap:14px}
+.links a{text-decoration:none;font-weight:500}
+.links a:hover{color:#f0a24a}
+.links small{display:block;color:#cdbba8;font-size:.82rem}
+form{display:grid;gap:14px}
+label{font-size:.9rem;font-weight:500;display:grid;gap:6px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid #5a4332;background:#2b1d14;color:#fff;width:100%}
+input:focus,textarea:focus{outline:3px solid #f0a24a;outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+.contact .btn.primary{background:#f0a24a;border-color:#f0a24a;color:#2a1500;justify-self:start}
+.note{font-size:.82rem;color:#cdbba8}
+
+footer{padding:26px 0;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:var(--accent);font-weight:600;text-decoration:none}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .dot{animation:none}
+  .btn{transition:none}
+}
+
+@media (max-width:900px){
+  .hero-grid,.about-grid,.contact-grid,.edu-grid{grid-template-columns:1fr}
+  .skill-groups,.project-grid{grid-template-columns:1fr}
+  section{padding:64px 0}
+}
+@media (max-width:760px){
+  #menu{display:grid}
+  nav ul{position:absolute;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;padding:18px 20px;gap:16px;display:none}
+  nav ul.open{display:flex}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Hussein<span>.</span>Korow</a>
+    <nav aria-label="Main">
+      <ul id="navlist">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="theme" aria-label="Switch between light and dark mode">&#9680;</button>
+      <button class="icon-btn" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navlist">&#9776;</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Hussein Korow Noor</h1>
+      <p class="role">ICT Officer | Data Analyst | Computer Scientist</p>
+      <p class="value">I keep ICT systems running and turn data into clear reports, so teams in Wajir and beyond can work without interruption.</p>
+      <div class="actions">
+        <a class="btn primary" href="Hussein_Korow_Noor_CV.pdf" download>Download CV</a>
+        <a class="btn ghost" href="#contact">Contact Me</a>
+      </div>
+      <p class="alt-cv">Also available as <a href="Hussein_Korow_Noor_CV.docx" download>Word (.docx)</a></p>
+    </div>
+    <figure class="portrait reveal">
+      <img src="headshot.jpg" alt="Hussein Korow Noor in a dark suit, smiling" width="720" height="900" onerror="this.parentNode.classList.add('noimg');this.remove()">
+      <aside class="board" aria-label="Areas of work">
+      <h2>What I work on</h2>
+      <ul>
+        <li><span class="dot" aria-hidden="true"></span><span><strong>User support</strong><small>Hardware, software and network issues fixed fast</small></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><strong>Infrastructure</strong><small>Computers, networks, printers and servers kept reliable</small></span></li>
+        <li><span class="dot" aria-hidden="true"></span><span><strong>Data and reporting</strong><small>Analysis, dashboards and clear recommendations</small></span></li>
+      </ul>
+    </aside>
+    </figure>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <h2>About me</h2>
+      <p>I am a Computer Science graduate from Egerton University who enjoys solving practical technology problems. My work so far has covered ICT support at a college, network monitoring at a county government, and customer data analysis at a bank.</p>
+      <p>I care about systems that people can rely on, and about explaining technical matters in plain language. I learn new tools quickly, I pay attention to detail, and I take data security and confidentiality seriously. I am now looking for an ICT Officer or junior data analyst role where I can keep building on this.</p>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>Location</dt><dd>Wajir, Kenya</dd></div>
+      <div><dt>Degree</dt><dd>BSc Computer Science, Second Class Honours (Upper Division)</dd></div>
+      <div><dt>Hands-on experience since</dt><dd>2023, across 3 roles</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <p class="lead">The tools and areas I use most.</p>
+    <div class="skill-groups">
+      <div class="group reveal"><h3>Systems and databases</h3>
+        <ul class="chips"><li>Python</li><li>Object-oriented programming</li><li>SQL</li><li>Database design</li><li>Data structures and algorithms</li><li>Web development fundamentals</li><li>Testing and debugging</li></ul></div>
+      <div class="group reveal"><h3>ICT infrastructure and support</h3>
+        <ul class="chips"><li>Computer networks</li><li>Operating systems</li><li>Equipment configuration</li><li>Troubleshooting</li><li>Preventive maintenance</li><li>User support</li></ul></div>
+      <div class="group reveal"><h3>Data and reporting</h3>
+        <ul class="chips"><li>Data analysis</li><li>Data cleaning</li><li>Data visualization</li><li>Dashboards</li><li>Microsoft Excel</li><li>Tableau (course lab)</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Most recent first.</p>
+    <ol class="timeline">
+      <li class="reveal">
+        <div class="role-head"><h3>ICT Support Officer</h3><span class="when">Oct 2025 to present</span></div>
+        <p class="org">Nuria College, Wajir</p>
+        <ul>
+          <li>Support staff and students with hardware, software and network problems to keep downtime low.</li>
+          <li>Maintain computers, network devices, printers, internet connectivity and servers across departments.</li>
+          <li>Monitor network performance and fix issues to keep online learning platforms available.</li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <div class="role-head"><h3>Junior Data Analyst</h3><span class="when">Jul 2025 to Sep 2025</span></div>
+        <p class="org">Equity Bank, Wajir</p>
+        <ul>
+          <li>Analysed customer and transaction data to find service trends and bottlenecks.</li>
+          <li>Built and maintained performance reports and dashboards for management.</li>
+          <li>Carried out customer segmentation and recommended process improvements.</li>
+        </ul>
+      </li>
+      <li class="reveal">
+        <div class="role-head"><h3>ICT Attach&eacute;</h3><span class="when">May 2023 to Aug 2023</span></div>
+        <p class="org">County Government of Wajir, ICT Department</p>
+        <ul>
+          <li>Helped monitor and maintain the county network and troubleshoot staff ICT issues.</li>
+          <li>Took part in preventive and corrective maintenance of computers, printers and network devices.</li>
+          <li>Assisted with installing, configuring and updating systems, software and equipment.</li>
+        </ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="lead">Selected work. Replace the placeholders below with your real projects.</p>
+    <div class="project-grid">
+      <article class="card reveal"><h3>[Project name 1]</h3>
+        <p><b>Problem:</b> [What problem did it solve?]</p><p><b>Tools:</b> [e.g. Python, SQL]</p><p><b>Outcome:</b> [What changed because of it?]</p>
+        <a href="#">View project</a></article>
+      <article class="card reveal"><h3>[Project name 2]</h3>
+        <p><b>Problem:</b> [What problem did it solve?]</p><p><b>Tools:</b> [e.g. Excel, dashboards]</p><p><b>Outcome:</b> [What changed because of it?]</p>
+        <a href="#">View project</a></article>
+      <article class="card reveal"><h3>[Project name 3]</h3>
+        <p><b>Problem:</b> [What problem did it solve?]</p><p><b>Tools:</b> [e.g. networking, web]</p><p><b>Outcome:</b> [What changed because of it?]</p>
+        <a href="#">View project</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="education">
+  <div class="wrap">
+    <h2>Education and certifications</h2>
+    <div class="edu-grid" style="margin-top:28px">
+      <div class="edu reveal">
+        <h3>Bachelor of Science in Computer Science</h3>
+        <p>Egerton University, Njoro Campus<br>Jan 2021 to Nov 2025<br>Second Class Honours, Upper Division</p>
+      </div>
+      <div class="certs reveal">
+        <h3>Certifications</h3>
+        <ul><li><strong style="color:var(--head)">Data Analytics Essentials</strong><br>Cisco Networking Academy, issued Oct 2026<br>Covers Excel, SQL, Tableau and data preparation labs<br><a href="Data_Analytics_Essentials_Certificate.pdf" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">View certificate</a></li><li>[Add another certification, e.g. CCNA]</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Contact me</h2>
+      <p class="lead">Open to ICT Officer and junior data analyst roles. Send a message and I will reply.</p>
+      <ul class="links">
+        <li><a href="mailto:husseinkorow009@gmail.com">husseinkorow009@gmail.com</a><small>Email</small></li>
+        <li><a href="tel:+254722144769">0722 144 769</a><small>Phone</small></li>
+        <li><a href="https://www.linkedin.com/in/hussein-korow-61040a257" target="_blank" rel="noopener">linkedin.com/in/hussein-korow</a><small>LinkedIn</small></li>
+        <li><a href="https://github.com/husseinkorow" target="_blank" rel="noopener">github.com/husseinkorow</a><small>GitHub</small></li>
+      </ul>
+    </div>
+    <form id="form">
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" required></textarea></label>
+      <button class="btn primary" type="submit">Send message</button>
+      <p class="note">This opens your email app with the message ready to send.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>&copy; <span id="yr">2026</span> Hussein Korow Noor</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var saved=localStorage.getItem("theme");if(saved)root.setAttribute("data-theme",saved);}catch(e){}
+  document.getElementById("theme").addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")==="dark"||(!root.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);
+    var next=dark?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+  });
+  var menu=document.getElementById("menu"),list=document.getElementById("navlist");
+  menu.addEventListener("click",function(){
+    var open=list.classList.toggle("open");
+    menu.setAttribute("aria-expanded",open);
+  });
+  list.addEventListener("click",function(e){if(e.target.tagName==="A"){list.classList.remove("open");menu.setAttribute("aria-expanded","false");}});
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  var items=document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:.15});
+    items.forEach(function(el){io.observe(el);});
+  }else{items.forEach(function(el){el.classList.add("in");});}
+  document.getElementById("form").addEventListener("submit",function(e){
+    e.preventDefault();
+    var f=e.target.elements,n=f.name.value.trim(),m=f.email.value.trim(),b=f.message.value.trim();
+    var body="From: "+n+" ("+m+")\n\n"+b;
+    location.href="mailto:husseinkorow009@gmail.com?subject="+encodeURIComponent("Portfolio enquiry from "+n)+"&body="+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
